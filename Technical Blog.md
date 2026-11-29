@@ -792,7 +792,7 @@ RMSE의 ‘제곱근’은 자기 자신을 곱했을 때 원래 수가 되는 �
 
 수면일지에서 모델 입력을 만드는 과정, 예측 결과를 평가하는 방법, 두 모델로 취침 시각을 추정하는 과정을 설명합니다.
 
-[추가 발표 자료(HTML)](presentation/sleep-diary-supplement.html)에서 다운로드 아이콘을 눌러 파일을 내려받은 뒤 브라우저에서 열어 주세요.
+[추가 발표 자료 보기](presentation/sleep-diary-supplement.pdf)
 
 ## 8. 참고자료 (Related Work)
 
