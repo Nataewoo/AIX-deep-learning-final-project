@@ -12,19 +12,24 @@
 
 우리가 만들고 싶은 건 **내 수면일지에서 잠드는 패턴을 파악해, 내일 오전 8시에 더 개운하게 일어나려면 오늘 밤 몇 시에 잠자리에 들면 좋을지 알려주는 모델**입니다.
 
-## 목차
+<h2 align="center">목차</h2>
 
-- [0. 프로젝트 팀원 및 역할 소개](#0-프로젝트-팀원-및-역할-소개)
-- [1. 프로젝트 개요와 문제 정의 (Proposal)](#1-프로젝트-개요와-문제-정의-proposal)
-- [2. 수면일지 데이터와 전처리 (Dataset)](#2-수면일지-데이터와-전처리-dataset)
-- [3. 모델 설계와 학습 (Methodology)](#3-모델-설계와-학습-methodology)
-- [4. 최종 모델 테스트 (Test Results)](#4-최종-모델-테스트-test-results)
-- [5. 모델 평가와 오차 분석 (Evaluation & Analysis)](#5-모델-평가와-오차-분석-evaluation--analysis)
-- [6. 고찰 (Conclusion & Discussion)](#6-고찰-conclusion--discussion)
-- [7. 프로젝트 발표](#7-프로젝트-발표)
-  - [7-1. 발표 영상](#7-1-발표-영상)
-  - [7-2. 추가 이해를 위한 설명 자료](#7-2-추가-이해를-위한-설명-자료)
-- [8. 참고자료 (Related Work)](#8-참고자료-related-work)
+<div align="center">
+
+[0. 프로젝트 팀원 및 역할 소개](#0-프로젝트-팀원-및-역할-소개)\
+[1. 프로젝트 개요와 문제 정의 (Proposal)](#1-프로젝트-개요와-문제-정의-proposal)\
+[2. 수면일지 데이터와 전처리 (Dataset)](#2-수면일지-데이터와-전처리-dataset)\
+[3. 모델 설계와 학습 (Methodology)](#3-모델-설계와-학습-methodology)\
+[4. 최종 모델 테스트 (Test Results)](#4-최종-모델-테스트-test-results)\
+[5. 모델 평가와 오차 분석 (Evaluation & Analysis)](#5-모델-평가와-오차-분석-evaluation--analysis)\
+[6. 고찰 (Conclusion & Discussion)](#6-고찰-conclusion--discussion)\
+[7. 프로젝트 발표](#7-프로젝트-발표)\
+[7-1. 발표 영상](#7-1-발표-영상) · [7-2. 추가 이해를 위한 설명 자료](#7-2-추가-이해를-위한-설명-자료)\
+[8. 참고자료 (Related Work)](#8-참고자료-related-work)
+
+</div>
+
+**발표영상 주소 :** [https://www.youtube.com/watch?v=3mqcGASV06Q](https://www.youtube.com/watch?v=3mqcGASV06Q)
 
 ## 0. 프로젝트 팀원 및 역할 소개
 
@@ -792,7 +797,7 @@ RMSE의 ‘제곱근’은 자기 자신을 곱했을 때 원래 수가 되는 �
 
 수면일지에서 모델 입력을 만드는 과정, 예측 결과를 평가하는 방법, 두 모델로 취침 시각을 추정하는 과정을 설명합니다.
 
-[추가 발표 자료 보기](https://github.com/Nataewoo/AIX-deep-learning-final-project/blob/b6ad75646c3f7a8ff2b48d3a2e36d34cf6bb84d0/presentation/sleep-diary-supplement.pdf)
+[추가 발표 자료 보기](https://github.com/Nataewoo/AIX-deep-learning-final-project/blob/main/%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C%20%28presentation%29/sleep-diary-supplement.pdf)
 
 ## 8. 참고자료 (Related Work)
 
