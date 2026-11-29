@@ -797,7 +797,7 @@ RMSE의 ‘제곱근’은 자기 자신을 곱했을 때 원래 수가 되는 �
 
 수면일지에서 모델 입력을 만드는 과정, 예측 결과를 평가하는 방법, 두 모델로 취침 시각을 추정하는 과정을 설명합니다.
 
-[추가 발표 자료 보기](https://github.com/Nataewoo/AIX-deep-learning-final-project/blob/main/%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C%20%28presentation%29/sleep-diary-supplement.pdf)
+[추가 발표 자료 보기](https://nataewoo.github.io/AIX-deep-learning-final-project/)
 
 ## 8. 참고자료 (Related Work)
 
